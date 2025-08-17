@@ -1,0 +1,14 @@
+{
+  "name": "flowise",
+  "version": "1.0.0",
+  "description": "Flowise deployment",
+  "scripts": {
+    "start": "flowise start"
+  },
+  "engines": {
+    "node": "18.x"
+  },
+  "dependencies": {
+    "flowise": "^1.6.0"
+  }
+}
